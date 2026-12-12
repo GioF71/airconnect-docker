@@ -18,6 +18,6 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_TOKEN }}
           repository: ${{ secrets.DOCKER_USERNAME }}/airconnect
-          readme: ./README.md
-          description: Run AirConnect on docker
+          readme-filepath: ./README.md
+          short-description: Run AirConnect on docker
           enable-url-completion: true
