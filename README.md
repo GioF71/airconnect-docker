@@ -142,6 +142,7 @@ The changelog of the upstream project is available [here](https://github.com/phi
 
 DATE|DESCRIPTION
 :---|:---
+2026-12-12|Updated github actions
 2026-12-11|Bump to version [1.12.5](https://github.com/philippe44/AirConnect/releases/tag/1.12.5)
 2026-10-05|Bump to version [1.12.4](https://github.com/philippe44/AirConnect/releases/tag/1.12.4)
 2026-09-25|Bump to version [1.12.3](https://github.com/philippe44/AirConnect/releases/tag/1.12.3)
