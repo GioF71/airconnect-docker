@@ -1,7 +1,7 @@
 # airconnect-docker
 
 A docker image for [AirConnect](https://github.com/philippe44/AirConnect).
-The latest images include version [1.12.5](https://github.com/philippe44/AirConnect/releases/tag/1.12.5).
+The latest images include version [1.12.7](https://github.com/philippe44/AirConnect/releases/tag/1.12.7).
 
 ## References
 
@@ -142,6 +142,7 @@ The changelog of the upstream project is available [here](https://github.com/phi
 
 DATE|DESCRIPTION
 :---|:---
+2026-12-15|Bump to version [1.12.7](https://github.com/philippe44/AirConnect/releases/tag/1.12.7)
 2026-12-12|Updated github actions
 2026-12-11|Bump to version [1.12.5](https://github.com/philippe44/AirConnect/releases/tag/1.12.5)
 2026-10-05|Bump to version [1.12.4](https://github.com/philippe44/AirConnect/releases/tag/1.12.4)
