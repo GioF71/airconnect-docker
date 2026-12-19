@@ -1,7 +1,7 @@
 ARG BASE_IMAGE
 FROM ${BASE_IMAGE:-debian:stable-slim} AS base_image
 
-ARG AIR_CONNECT_VERSION=1.12.7
+ARG AIR_CONNECT_VERSION=1.12.8
 
 RUN mkdir /app/bin -p
 COPY app/bin/install-pkg.sh /app/bin/

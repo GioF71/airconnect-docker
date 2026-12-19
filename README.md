@@ -1,7 +1,7 @@
 # airconnect-docker
 
 A docker image for [AirConnect](https://github.com/philippe44/AirConnect).
-The latest images include version [1.12.7](https://github.com/philippe44/AirConnect/releases/tag/1.12.7).
+The latest images include the latest upstream AirConnect release.
 
 ## References
 
@@ -142,34 +142,35 @@ The changelog of the upstream project is available [here](https://github.com/phi
 
 DATE|DESCRIPTION
 :---|:---
-2026-12-15|Bump to version [1.12.7](https://github.com/philippe44/AirConnect/releases/tag/1.12.7)
+2026-12-18|Bump to updated version
+2026-12-15|Bump to updated version
 2026-12-12|Updated github actions
-2026-12-11|Bump to version [1.12.5](https://github.com/philippe44/AirConnect/releases/tag/1.12.5)
-2026-10-05|Bump to version [1.12.4](https://github.com/philippe44/AirConnect/releases/tag/1.12.4)
-2026-09-25|Bump to version [1.12.3](https://github.com/philippe44/AirConnect/releases/tag/1.12.3)
-2026-09-24|Bump to version [1.12.2](https://github.com/philippe44/AirConnect/releases/tag/1.12.2)
-2026-09-07|Bump to version [1.11.3](https://github.com/philippe44/AirConnect/releases/tag/1.11.3)
-2026-08-08|Bump to version [1.11.2](https://github.com/philippe44/AirConnect/releases/tag/1.11.2)
-2026-08-04|Bump to version [1.11.1](https://github.com/philippe44/AirConnect/releases/tag/1.11.1)
-2026-06-28|Bump to version [1.10.1](https://github.com/philippe44/AirConnect/releases/tag/1.10.1)
-2025-11-21|Bump to version [1.9.3](https://github.com/philippe44/AirConnect/releases/tag/1.9.3)
-2025-10-24|Bump to version [1.9.2](https://github.com/philippe44/AirConnect/releases/tag/1.9.2)
+2026-12-11|Bump to updated version
+2026-10-05|Bump to updated version
+2026-09-25|Bump to updated version
+2026-09-24|Bump to updated version
+2026-09-07|Bump to updated version
+2026-08-08|Bump to updated version
+2026-08-04|Bump to updated version
+2026-06-28|Bump to updated version
+2025-11-21|Bump to updated version
+2025-10-24|Bump to updated version
 2025-10-19|Fix build adding [libatomic1](https://packages.debian.org/trixie/libatomic1) (see [issue #14](https://github.com/GioF71/airconnect-docker/issues/14))
 2025-10-11|Build for arm/v5 instead of arm/v6
-2025-10-11|Bump to version [1.9.1](https://github.com/philippe44/AirConnect/releases/tag/1.9.1)
+2025-10-11|Bump to updated version
 2025-06-16|Add support for linux/arm/v6 (see [issue #8](https://github.com/GioF71/airconnect-docker/issues/8))
 2024-10-16|Add variable USER_MODE and USE_CONFIG_VOLUME
-2024-03-15|Bump to version [1.8.3](https://github.com/philippe44/AirConnect/releases/tag/1.8.3)
+2024-03-15|Bump to updated version
 2024-03-11|Prefer ip over iface for the select network interface
 2024-03-09|Auto select network interface (see [#3](https://github.com/GioF71/airconnect-docker/issues/3))
 2024-01-26|Add support for log levels
-2024-01-15|Bump to version [1.7.0](https://github.com/philippe44/AirConnect/releases/tag/1.7.0)
-2024-01-09|Bump to version [1.6.3](https://github.com/philippe44/AirConnect/releases/tag/1.6.3)
-2023-12-27|Bump to version [1.6.2](https://github.com/philippe44/AirConnect/releases/tag/1.6.2)
-2023-12-26|Bump to version [1.6.1](https://github.com/philippe44/AirConnect/releases/tag/1.6.1)
-2023-12-18|Bump to version [1.6.0](https://github.com/philippe44/AirConnect/releases/tag/1.6.0)
+2024-01-15|Bump to updated version
+2024-01-09|Bump to updated version
+2023-12-27|Bump to updated version
+2023-12-26|Bump to updated version
+2023-12-18|Bump to updated version
 2023-12-05|Add support for LATENCY (see [#1](https://github.com/GioF71/airconnect-docker/issues/1))
-2023-12-05|Bump to version [1.5.4](https://github.com/philippe44/AirConnect/releases/tag/1.5.4)
-2023-12-02|Bump to version [1.5.3](https://github.com/philippe44/AirConnect/releases/tag/1.5.3)
-2023-11-28|Bump to version [1.5.0](https://github.com/philippe44/AirConnect/releases/tag/1.5.0)
+2023-12-05|Bump to updated version
+2023-12-02|Bump to updated version
+2023-11-28|Bump to updated version
 2023-11-22|First working release
